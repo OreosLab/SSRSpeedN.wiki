@@ -1,5 +1,3 @@
-# 说明
-
 # Instructions
 
 ## Assemble the source code and clients
@@ -9,6 +7,8 @@ You need to download the Source code and clients_xxx.zip, unzip them, and then m
 ## Windows advanced usage
 
 Add the bin folder path of your own to the environment variable PATH, then type `ssrspeed` on the command line to run the program.
+
+# 说明
 
 ## 组装源码和客户端
 
