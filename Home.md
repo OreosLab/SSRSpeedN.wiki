@@ -28,7 +28,7 @@ ssrspeed -h
 
 3. 下载最新的 [`clients_xxx.zip`](https://github.com/OreosLab/SSRSpeedN/releases)，解压缩，然后将其中的文件夹移动到上一步指定工作目录的 `resources/clients` 文件夹中。
 
-4. 下载最新的 [GeoIP2 GeoLite2 Databases](https://github.com/P3TERX/GeoLite.mmdb/releases/)，将 `GeoLite2-ASN.mmdb` 和 `GeoLite2-City.mmdb` 放入上一步指定工作目录的 `resources/databases` 文件夹中。
+4. 下载最新的 [GeoIP2 GeoLite2 Databases](https://github.com/P3TERX/GeoLite.mmdb/releases/)，将 `GeoLite2-ASN.mmdb` 和 `GeoLite2-City.mmdb` 放入之前指定工作目录的 `resources/databases` 文件夹中。
 
 ## 用法
 
