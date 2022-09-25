@@ -26,7 +26,7 @@ ssrspeed -h
 
 ## 安装
 
-1. 在命令行中输入 `pip install -U ssrspeed`。
+1. 在命令行中输入 `pip install -U ssrspeed`。如果你不懂透明代理或 pip 安装出现问题，可以使用清华源：`pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -U ssrspeed`。
 
 2. 设置你的**工作目录**。
 
